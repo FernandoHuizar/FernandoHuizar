@@ -32,15 +32,15 @@
 
 ---
 
-## AI and Non-Human Identity Labs
+## Featured Labs
 
 | Project | What it shows | Stack | Status |
 |---|---|---|---|
-| [**AI Agent Governance Lab**](https://github.com/FernandoHuizar/ai-agent-governance-lab) | Copies how a bank would keep AI agents under control the same way it controls employees. Each agent gets its own identity, a human owner and only the access its job needs. Risky actions wait for a person to approve, and any agent can be shut off and retired cleanly. | Entra Agent ID · Microsoft Foundry · Logic Apps · PowerShell · Microsoft Graph | ![Complete](https://img.shields.io/badge/Complete-2ea44f?style=flat-square) |
-| [**AI Audit and Compliance Lab**](https://github.com/FernandoHuizar/ai-audit-compliance-lab) | Checks the agents from the first lab the way a bank checks access every year. I tested an AI helper against my own answers. It missed half, so a person did the check. Every problem got fixed or kept with a reason, and it all went into an audit report. | Entra Agent ID · Microsoft Foundry · PowerShell · Microsoft Graph | ![Complete](https://img.shields.io/badge/Complete-2ea44f?style=flat-square) |
+| [**AI Agent Governance and Audit Lab**](https://github.com/FernandoHuizar/ai-agent-governance-lab) | Part 1 keeps AI agents under control the way a bank controls employees. Each agent gets its own identity, a human owner and only the access its job needs. Risky actions wait for a person, and any agent can be shut off and retired cleanly. Part 2 audits those controls like Internal Audit would. I tested an AI helper against my own answers, it missed half, so a person did the review and every finding went into an audit report. | Entra Agent ID · Microsoft Foundry · Logic Apps · PowerShell · Microsoft Graph | ![Complete](https://img.shields.io/badge/Complete-2ea44f?style=flat-square) |
+| [**SAML and OIDC Federation (Okta SSO & MFA)**](https://github.com/FernandoHuizar/Okta-SSO-MFA-Lab) | Single sign-on and MFA for 3 apps with SAML and OIDC, plus 5 sign-in problems I reproduced and fixed. | Okta · SAML 2.0 · OIDC · MFA | ![Complete](https://img.shields.io/badge/Complete-2ea44f?style=flat-square) |
 
 <details>
-<summary><b>Earlier labs</b> (identity lifecycle, SSO, provisioning and access reviews)</summary>
+<summary><b>Earlier labs</b> (identity lifecycle, provisioning and access reviews)</summary>
 
 <br>
 
@@ -48,7 +48,6 @@
 |---|---|---|
 | [**Havlund Pharma: HR-Driven Identity Lifecycle**](https://github.com/FernandoHuizar/havlund-identity-lifecycle) | HR changes flow into Okta, Active Directory and Entra ID automatically. A drift check compares all three with HR and caught all 3 problems I planted. | Okta API · Active Directory · Entra ID · Python · PowerShell |
 | [**SCIM Provisioning Server**](https://github.com/FernandoHuizar/scim-provisioning-lab) | A small server I wrote so Okta can create and turn off accounts in an app automatically. | Okta · SCIM 2.0 · Node.js |
-| [**Okta SSO & MFA**](https://github.com/FernandoHuizar/Okta-SSO-MFA-Lab) | Single sign-on and MFA for 3 apps, plus 5 sign-in problems I reproduced and fixed. | Okta · SAML · OIDC · MFA |
 | [**Enterprise App Provisioning**](https://github.com/FernandoHuizar/Enterprise-App-Provisioning-Lab) | Entra ID creating and turning off ServiceNow accounts automatically. | Entra ID · ServiceNow |
 | [**PIM & Access Reviews**](https://github.com/FernandoHuizar/PIM-Access-Reviews-Lab) | Admin rights only when needed, and a 30-user access review that removed 8. | Entra ID · PIM · Access Reviews |
 | [**Hybrid Identity & AD**](https://github.com/FernandoHuizar/Hybrid-Identity-AD-Lab) | Active Directory synced to Entra ID, with access given by group. | Active Directory · Entra Connect · PowerShell |
